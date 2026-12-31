@@ -5,6 +5,10 @@ All notable changes to PekApex will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-31
+### Added
+- **Calendar File:** The app can read the calendar of a racing series: weekends, tracks with their time zone, and sessions. It knows moved, cancelled and postponed races, and sessions whose time is not known yet. A broken file is refused as a whole. Nothing of it is on the screen yet.
+
 ## [0.1.0] - 2026-12-31
 ### Added
 - **First App:** PekApex can be built and opened. It shows its name and has the duck with a "PekApex" sign as its icon, but no races yet.
